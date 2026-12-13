@@ -1,0 +1,30 @@
+.page-title p.muted {
+  margin-top: 0.15rem;
+}
+.note {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+.dash-grid .wide {
+  grid-column: 1 / -1;
+}
+.filter-chips {
+  margin-bottom: 1.25rem;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1.25rem;
+}
+.highlights dt {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.highlights dd {
+  margin-top: 0.15rem;
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

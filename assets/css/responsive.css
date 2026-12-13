@@ -1,0 +1,70 @@
+/* Hidden on desktop */
+.navbar .menu-button,
+.backdrop {
+  display: none;
+}
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Tablets and phones */
+@media (max-width: 900px) {
+  .page {
+    margin-left: 0;
+  }
+  .navbar .menu-button {
+    display: grid;
+  }
+  .navbar {
+    padding: var(--space);
+  }
+  .content {
+    padding: 0 var(--space) 2rem;
+  }
+
+  .sidebar {
+    z-index: 20;
+    width: min(270px, 85vw);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition:
+      transform var(--speed),
+      visibility var(--speed);
+  }
+  .menu-open .sidebar {
+    transform: translateX(0);
+    visibility: visible;
+  }
+  .menu-open .backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: rgba(25, 20, 35, 0.45);
+  }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.7rem;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 1.5rem;
+  }
+  .hero-flower {
+    display: none;
+  }
+}
+
+/* For people who prefer less movement */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

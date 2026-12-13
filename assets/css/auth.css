@@ -1,0 +1,71 @@
+.auth {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: var(--space);
+}
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: var(--radius-large);
+}
+.auth-card form {
+  display: grid;
+  gap: var(--space);
+  margin-top: 1.5rem;
+}
+.auth-card label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+.auth-card input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.auth-card label.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 400;
+}
+.button {
+  padding: 0.8rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--accent);
+  color: #383342;
+  border: 0;
+  border-radius: var(--radius);
+}
+.button:hover {
+  filter: brightness(0.96);
+}
+.message {
+  margin-top: var(--space);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius);
+  color: #383342;
+}
+.success {
+  background: #cde8d5;
+}
+.error {
+  background: #f8d0d0;
+}
+
+.auth-link {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+.auth-link a {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+}

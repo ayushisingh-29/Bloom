@@ -1,0 +1,66 @@
+.note-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+}
+.note.unread {
+  border-left: 5px solid #e58fb0;
+  background: var(--accent-soft);
+}
+.note-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--lavender);
+  color: #383342;
+}
+.note-overdue {
+  background: #f8d0d0;
+}
+.note-due {
+  background: #d8e8fa;
+}
+.note-habit {
+  background: #cde8d5;
+}
+.note-focus {
+  background: #dcd2f7;
+}
+.note-reward {
+  background: #f4b8cc;
+}
+.note-body {
+  flex: 1;
+  min-width: 0;
+}
+.note-body p {
+  overflow-wrap: anywhere;
+}
+.note-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+.note-actions .button {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+  .note {
+    flex-wrap: wrap;
+  }
+  .note-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

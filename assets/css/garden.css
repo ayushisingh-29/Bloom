@@ -1,0 +1,100 @@
+.garden-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.level-badge {
+  display: grid;
+  place-content: center;
+  width: 92px;
+  height: 92px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  text-align: center;
+  background: linear-gradient(135deg, var(--accent), var(--lavender));
+  color: #383342;
+}
+.level-badge small {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.level-badge strong {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  line-height: 1;
+}
+.summary-main {
+  flex: 1 1 240px;
+  display: grid;
+  gap: 0.35rem;
+}
+.sources {
+  display: grid;
+  gap: 0.25rem;
+  list-style: none;
+  font-size: 0.9rem;
+}
+.sources strong {
+  color: var(--text);
+}
+
+.garden-scene {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-large);
+  background: linear-gradient(#eaf5ee, #cde8d5);
+}
+.plot {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: center;
+  padding: 0.75rem 0.5rem;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.55);
+  color: #383342;
+}
+.plot svg {
+  width: 100%;
+  max-width: 130px;
+  height: auto;
+}
+.plot figcaption {
+  display: grid;
+  text-align: center;
+  line-height: 1.3;
+}
+.plot figcaption span {
+  font-size: 0.85rem;
+  color: #5e5868;
+}
+[data-theme="dark"] .garden-scene {
+  background: linear-gradient(#2c3a33, #24302b);
+}
+[data-theme="dark"] .plot {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.locked-list {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+.locked-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.locked-list li span {
+  flex: 1;
+}
+.locked-list svg.lucide {
+  width: 18px;
+  height: 18px;
+  color: var(--muted);
+}
