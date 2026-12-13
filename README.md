@@ -85,21 +85,21 @@ bloom/
 
 ## Screenshots
 
-| Tasks                                                                                | Calendar                                                                                |
-| ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- |
-| ![Tasks]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 201537.png") | ![Calendar]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 201557.png") |
+| Tasks                                | Calendar                                   |
+| ------------------------------------ | ------------------------------------------ |
+| ![Tasks](docs/screenshots/tasks.png) | ![Calendar](docs/screenshots/calendar.png) |
 
-| Habits                                                                                | Garden                                                                                |
-| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| ![Habits]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 201626.png") | ![Garden]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 201701.png") |
+| Habits                                 | Garden                                 |
+| -------------------------------------- | -------------------------------------- |
+| ![Habits](docs/screenshots/habits.png) | ![Garden](docs/screenshots/garden.png) |
 
-| Journal                                                                                | Analytics                                                                                |
-| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| ![Journal]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 201716.png") | ![Analytics]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 201730.png") |
+| Journal                                  | Analytics                                    |
+| ---------------------------------------- | -------------------------------------------- |
+| ![Journal](docs/screenshots/journal.png) | ![Analytics](docs/screenshots/analytics.png) |
 
-| Focus room                                                                                | Mobile                                                                                |
-| ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| ![Focus room]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 201649.png") | ![Mobile]("C:\xampp\htdocs\bloom\docs\schreenshots\Screenshot 2026-12-13 202058.png") |
+| Focus room                                | Mobile                                 |
+| ----------------------------------------- | -------------------------------------- |
+| ![Focus room](docs/screenshots/focus.png) | ![Mobile](docs/screenshots/mobile.png) |
 
 ## Author
 
